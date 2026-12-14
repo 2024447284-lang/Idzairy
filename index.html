@@ -1,0 +1,183 @@
+<html>
+<head>
+
+<title>Muhammad Idzairy Bin Berdy | His profile</title>
+<link rel="icon" type="image/png" href="faiz.png">
+
+</head>
+
+<style>
+header{
+    background:royalblue;
+    color:white;
+    padding:40px;
+}
+
+header h1{
+    font-size:40px;
+}
+ .btn {
+    background-color: #FFFFFF;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+
+
+body{
+    background:#f3eadb;
+    font-family:Arial, sans-serif;
+    margin:0;
+}
+
+}
+
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    background:orange;
+    color:black;
+    padding:12px 20px;
+    border-radius:10px;
+    margin-right:10px;
+}
+.profile-pic{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+    border:8px solid white;
+    display:block;
+    margin:20px auto;
+}
+
+.intro-card{
+    background:royalblue;
+    color:white;
+    padding:30px;
+    border-radius:20px;
+    width:80%;
+    margin:30px auto;
+    box-shadow:-10px 10px lightblue;
+}
+
+.card {
+    background: royalblue;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+
+footer {
+    background: ;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+}
+
+audio,
+video{
+    width: 100%;
+}
+
+</style>
+
+<body>
+
+<header>
+    <h1>Muhammad Idzairy Bin Berdy | About Me</h1>
+    <p id="datetime"></p>
+<script>
+function updateTime(){
+    const now = new Date();
+    document.getElementById('datetime').innerHTML =
+    now.toLocaleString();
+}
+
+setInterval(updateTime,1000);
+updateTime();
+</script>
+
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="academics.html">Academics</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="experiences.html">Experience</a>
+    <a href="galleries.html">Galleries</a>
+    <a href="contact.html">Contacts</a>
+</nav>
+	<img src="graduation spm.jpg" alt="Profile Picture" class="profile-pic">
+
+<section class="intro-card">
+	<h1>Hi, I'm Zai</h1>
+	<p>	
+I am 20 years old, and currently studying at Universiti Teknologi Mara, Kota Samarahan, Sarawak.
+	<br>
+	I am want to finish my diploma and continue my study further.
+</p>
+</section>
+
+<section class="card">
+    <h2>Birthdate:</h2> 
+    <h2>17 March 2006</h2>
+</section>
+
+<section class="card">
+    <h2>Favorite food:</h2>
+    <h2>Fried Chickhen</h2>
+</section>
+
+<section class="card">
+    <h2>Interests:</h2>
+    <h2>Drawing, writing short story and gaming</h2>
+    </section>
+
+<div class="card">
+    <h2>Background Music</h2>
+
+    <p>8 Letters - Why Don't We</p>
+
+    <audio controls>
+        <source src="8 Letters - Why Don't We [Official Music Video].mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+</div>
+
+<div class="card">
+    <h2>Video</h2>
+
+    <video controls width="100%">
+        <source src="zeztz.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+</body>
+
+<footer>
+    <p>
+        © Matthius Jitai Peter Anak Kethy. The website is developed
+        to fulfill the requirement of IMD318. 2026
+    </p>
+</footer>
+
+</html>

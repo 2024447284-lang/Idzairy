@@ -1,0 +1,179 @@
+<html>
+<head>
+
+<title>Muhammad Idzairy Bin Berdy | Academics</title>
+<link rel="icon" type="image/png" href="faiz.png">
+
+</head>
+
+<style>
+header{
+    background:royalblue;
+    color:white;
+    padding:40px;
+}
+
+header h1{
+    font-size:40px;
+}
+ .btn {
+    background-color: #FFFFFF;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+
+
+body{
+    background:#f3eadb;
+    font-family:Arial, sans-serif;
+    margin:0;
+}
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    background:orange;
+    color:black;
+    padding:12px 20px;
+    border-radius:10px;
+    margin-right:10px;
+}
+
+.intro-card{
+    background:royalblue;
+    color:white;
+    padding:30px;
+    border-radius:20px;
+    width:80%;
+    margin:30px auto;
+    box-shadow:-10px 10px lightblue;
+}
+
+.card {
+    background: royalblue;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.tag{
+    display:inline-block;
+    background:#bde5d0;
+    padding:10px 20px;
+    border-radius:30px;
+    margin:5px;
+}
+
+.gallery {
+    background: white;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.gallery h2 {
+    color: black;
+}
+
+.gallery-item {
+    background: orange;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    display: fit to screen;
+    border-radius: 10px;
+}
+
+footer {
+    background: ;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+</style>
+
+<body>
+
+<header>
+    <h1>Muhammad Idzairy Bin Berdy | Academics Journey</h1>
+    <p id="datetime"></p>
+<script>
+function updateTime(){
+    const now = new Date();
+    document.getElementById('datetime').innerHTML =
+    now.toLocaleString();
+}
+
+setInterval(updateTime,1000);
+updateTime();
+</script>
+
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="academics.html">Academics</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="experiences.html">Experience</a>
+    <a href="galleries.html">Galleries</a>
+    <a href="contact.html">Contacts</a>
+</nav>
+
+
+<section class="intro-card">
+	<h1>Academics journey</h1>
+	<p>	
+	This is Idzairy's academic journey.
+</p>
+</section>
+
+    <div class="gallery-item">
+        <img src="Uitm campus sm.jpg" alt="">
+        <h3>Currently studying</h3>
+	<br>
+	<p>2024 - on going</p>
+    </div>
+
+    <div class="gallery-item">
+        <img src="smk st. anthony.jpg" alt="taking dean's award">
+        <h3>SMK St. Anthony, Tenom, Sabah</h3>
+	<br>
+	<p>2019 - 2023</p>
+
+    </div>
+
+    <div class="gallery-item">
+        <img src="sk saint anthony.jpg" alt="spm award">
+        <h3>SK St. Anthony, Tenom, Sabah</h3>
+	<br>
+	<p>2013 - 2018</p>
+
+</body>
+
+<footer>
+    <p>
+        © Matthius Jitai Peter Anak Kethy. The website is developed
+        to fulfill the requirement of IMD318. 2026
+    </p>
+</footer>
+
+</html>
