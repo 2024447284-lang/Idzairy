@@ -62,16 +62,25 @@ nav a{
 
 .gallery-item {
     background: orange;
-    width: auto;
-    border-radius: 10px;
-    margin-bottom: 15px;
+    width: 90%;
+    max-width: 900px;
+    border-radius: 15px;
+    margin: 20px auto;
+    padding: 20px;
     overflow: hidden;
+    box-sizing: border-box;
 }
 
 .gallery-item img {
-    width: auto;
+    width: 250px;
+    height: 180px;
+    max-width: 100%;
+    object-fit: cover;
     display: block;
+    border: 3px solid white;
     border-radius: 10px;
+    padding: 3px;
+    box-sizing: border-box;
 }
 
 footer {
